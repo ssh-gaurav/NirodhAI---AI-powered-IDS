@@ -1,0 +1,22 @@
+# Data processing
+pandas
+numpy
+
+# Machine learning
+scikit-learn
+xgboost
+joblib
+
+# Data visualization
+matplotlib
+seaborn
+
+# Exploratory data analysis
+jupyter
+ipykernel
+
+# Explainable AI
+shap
+
+# Handle imbalanced datasets
+imbalanced-learn

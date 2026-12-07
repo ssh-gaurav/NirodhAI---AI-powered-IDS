@@ -1,0 +1,240 @@
+{
+  "initial_rows": 2830743,
+  "initial_cols": 79,
+  "dropped_duplicate_cols": [
+    "Fwd Header Length.1"
+  ],
+  "dropped_nan_or_inf_rows": 2867,
+  "dropped_duplicate_rows": 307078,
+  "dropped_invalid_negative_rows": 142,
+  "dropped_constant_cols": [
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ],
+  "final_rows": 2520656,
+  "final_cols": 72,
+  "num_features": 69,
+  "label_distribution": {
+    "BENIGN": 2094915,
+    "DoS Hulk": 172846,
+    "DDoS": 128014,
+    "PortScan": 90694,
+    "DoS GoldenEye": 10286,
+    "FTP-Patator": 5931,
+    "DoS slowloris": 5385,
+    "DoS Slowhttptest": 5228,
+    "SSH-Patator": 3219,
+    "Bot": 1948,
+    "Web Attack - Brute Force": 1470,
+    "Web Attack - XSS": 652,
+    "Infiltration": 36,
+    "Web Attack - Sql Injection": 21,
+    "Heartbleed": 11
+  },
+  "category_distribution": {
+    "BENIGN": 2094915,
+    "DoS": 193745,
+    "DDoS": 128014,
+    "PortScan": 90694,
+    "BruteForce": 9150,
+    "WebAttack": 2143,
+    "Bot": 1948,
+    "Infiltration": 36,
+    "Heartbleed": 11
+  },
+  "binary_distribution": {
+    "BENIGN (0)": 2094915,
+    "ATTACK (1)": 425741
+  },
+  "split_sizes": {
+    "train": 1764459,
+    "val": 378098,
+    "test": 378099
+  },
+  "class_weights_multi": {
+    "BENIGN": 0.0802,
+    "Bot": 86.2394,
+    "DDoS": 1.3127,
+    "DoS GoldenEye": 16.3376,
+    "DoS Hulk": 0.9722,
+    "DoS Slowhttptest": 32.1395,
+    "DoS slowloris": 31.21,
+    "FTP-Patator": 28.3311,
+    "Heartbleed": 14703.825,
+    "Infiltration": 4705.224,
+    "PortScan": 1.8529,
+    "SSH-Patator": 52.2107,
+    "Web Attack - Brute Force": 114.3155,
+    "Web Attack - Sql Injection": 7842.04,
+    "Web Attack - XSS": 257.9618
+  },
+  "class_weights_category": {
+    "BENIGN": 0.1337,
+    "Bot": 143.7324,
+    "BruteForce": 30.6091,
+    "DDoS": 2.1878,
+    "DoS": 1.4456,
+    "Heartbleed": 24506.375,
+    "Infiltration": 7842.04,
+    "PortScan": 3.0881,
+    "WebAttack": 130.7007
+  },
+  "high_correlation_pairs_gt_0.98": [
+    {
+      "feature_1": "Fwd PSH Flags",
+      "feature_2": "SYN Flag Count",
+      "abs_corr": 1.0
+    },
+    {
+      "feature_1": "Fwd URG Flags",
+      "feature_2": "CWE Flag Count",
+      "abs_corr": 1.0
+    },
+    {
+      "feature_1": "RST Flag Count",
+      "feature_2": "ECE Flag Count",
+      "abs_corr": 1.0
+    },
+    {
+      "feature_1": "Fwd Packet Length Mean",
+      "feature_2": "Avg Fwd Segment Size",
+      "abs_corr": 1.0
+    },
+    {
+      "feature_1": "Bwd Packet Length Mean",
+      "feature_2": "Avg Bwd Segment Size",
+      "abs_corr": 1.0
+    },
+    {
+      "feature_1": "Total Fwd Packets",
+      "feature_2": "Subflow Fwd Packets",
+      "abs_corr": 1.0
+    },
+    {
+      "feature_1": "Total Length of Fwd Packets",
+      "feature_2": "Subflow Fwd Bytes",
+      "abs_corr": 1.0
+    },
+    {
+      "feature_1": "Total Backward Packets",
+      "feature_2": "Subflow Bwd Packets",
+      "abs_corr": 1.0
+    },
+    {
+      "feature_1": "Total Length of Bwd Packets",
+      "feature_2": "Subflow Bwd Bytes",
+      "abs_corr": 1.0
+    },
+    {
+      "feature_1": "Flow Duration",
+      "feature_2": "Fwd IAT Total",
+      "abs_corr": 0.9985
+    },
+    {
+      "feature_1": "Flow IAT Max",
+      "feature_2": "Fwd IAT Max",
+      "abs_corr": 0.9979
+    },
+    {
+      "feature_1": "Packet Length Mean",
+      "feature_2": "Average Packet Size",
+      "abs_corr": 0.9978
+    },
+    {
+      "feature_1": "Total Fwd Packets",
+      "feature_2": "Total Backward Packets",
+      "abs_corr": 0.9909
+    },
+    {
+      "feature_1": "Total Backward Packets",
+      "feature_2": "Subflow Fwd Packets",
+      "abs_corr": 0.9909
+    },
+    {
+      "feature_1": "Total Fwd Packets",
+      "feature_2": "Subflow Bwd Packets",
+      "abs_corr": 0.9909
+    },
+    {
+      "feature_1": "Subflow Fwd Packets",
+      "feature_2": "Subflow Bwd Packets",
+      "abs_corr": 0.9909
+    },
+    {
+      "feature_1": "Idle Mean",
+      "feature_2": "Idle Max",
+      "abs_corr": 0.9901
+    },
+    {
+      "feature_1": "Idle Mean",
+      "feature_2": "Idle Min",
+      "abs_corr": 0.9901
+    },
+    {
+      "feature_1": "Flow IAT Max",
+      "feature_2": "Idle Max",
+      "abs_corr": 0.9895
+    },
+    {
+      "feature_1": "Fwd Header Length",
+      "feature_2": "Bwd Header Length",
+      "abs_corr": 0.9893
+    },
+    {
+      "feature_1": "Fwd IAT Max",
+      "feature_2": "Idle Max",
+      "abs_corr": 0.9886
+    },
+    {
+      "feature_1": "Total Length of Bwd Packets",
+      "feature_2": "Bwd Header Length",
+      "abs_corr": 0.9865
+    },
+    {
+      "feature_1": "Bwd Header Length",
+      "feature_2": "Subflow Bwd Bytes",
+      "abs_corr": 0.9865
+    },
+    {
+      "feature_1": "Total Length of Bwd Packets",
+      "feature_2": "Fwd Header Length",
+      "abs_corr": 0.9834
+    },
+    {
+      "feature_1": "Max Packet Length",
+      "feature_2": "Packet Length Std",
+      "abs_corr": 0.9834
+    },
+    {
+      "feature_1": "Fwd Header Length",
+      "feature_2": "Subflow Bwd Bytes",
+      "abs_corr": 0.9834
+    },
+    {
+      "feature_1": "Total Fwd Packets",
+      "feature_2": "Fwd Header Length",
+      "abs_corr": 0.9827
+    },
+    {
+      "feature_1": "Fwd Header Length",
+      "feature_2": "Subflow Fwd Packets",
+      "abs_corr": 0.9827
+    },
+    {
+      "feature_1": "Bwd Packet Length Max",
+      "feature_2": "Bwd Packet Length Std",
+      "abs_corr": 0.9824
+    },
+    {
+      "feature_1": "Flow Packets/s",
+      "feature_2": "Fwd Packets/s",
+      "abs_corr": 0.9811
+    }
+  ]
+}
