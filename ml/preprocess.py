@@ -92,7 +92,7 @@ def clean_labels(df: pd.DataFrame) -> pd.DataFrame:
     df["Binary_Label"] = (df["Label"] != "BENIGN").astype(np.int8)
     return df
 
-
+## for better storage management.....
 def downcast_numeric(df: pd.DataFrame, exclude_cols: set[str]) -> pd.DataFrame:
     """Downcast float64 -> float32 and int64 -> int32 to reduce memory footprint."""
     for col in df.columns:

@@ -1,0 +1,147 @@
+{
+  "target": "Attack_Category (9 classes)",
+  "selection_metric": "val_macro_f1",
+  "best_technique": "XGBoost (Hist, Unweighted)",
+  "best_model_path": "model\\best_model.joblib",
+  "validation_comparison": [
+    {
+      "accuracy": 0.999204,
+      "macro_f1": 0.958799,
+      "weighted_f1": 0.999192,
+      "macro_precision": 0.993259,
+      "macro_recall": 0.93425,
+      "binary_attack_f1": 0.997739,
+      "binary_attack_recall": 0.998544,
+      "binary_attack_precision": 0.996936,
+      "train_seconds": 307.43,
+      "technique": "XGBoost (Hist, Unweighted)"
+    },
+    {
+      "accuracy": 0.999146,
+      "macro_f1": 0.949206,
+      "weighted_f1": 0.999165,
+      "macro_precision": 0.947006,
+      "macro_recall": 0.955667,
+      "binary_attack_f1": 0.99757,
+      "binary_attack_recall": 0.999609,
+      "binary_attack_precision": 0.99554,
+      "train_seconds": 274.27,
+      "technique": "XGBoost (Hist, Sqrt-Dampened Weights + Tuned)"
+    },
+    {
+      "accuracy": 0.999082,
+      "macro_f1": 0.920184,
+      "weighted_f1": 0.99911,
+      "macro_precision": 0.891708,
+      "macro_recall": 0.961254,
+      "binary_attack_f1": 0.997399,
+      "binary_attack_recall": 0.999875,
+      "binary_attack_precision": 0.994936,
+      "train_seconds": 291.03,
+      "technique": "XGBoost (Hist, Balanced Weights)"
+    },
+    {
+      "accuracy": 0.997363,
+      "macro_f1": 0.913223,
+      "weighted_f1": 0.997866,
+      "macro_precision": 0.918759,
+      "macro_recall": 0.956398,
+      "binary_attack_f1": 0.992365,
+      "binary_attack_recall": 0.999295,
+      "binary_attack_precision": 0.98553,
+      "train_seconds": 203.61,
+      "technique": "RandomForest (Balanced Subsample)"
+    },
+    {
+      "accuracy": 0.997929,
+      "macro_f1": 0.897886,
+      "weighted_f1": 0.998008,
+      "macro_precision": 0.866221,
+      "macro_recall": 0.961786,
+      "binary_attack_f1": 0.994022,
+      "binary_attack_recall": 0.999843,
+      "binary_attack_precision": 0.988268,
+      "train_seconds": 43.74,
+      "technique": "HistGradientBoosting (Balanced)"
+    }
+  ],
+  "test_metrics_best_model": {
+    "accuracy": 0.999151,
+    "macro_f1": 0.968048,
+    "weighted_f1": 0.999143,
+    "macro_precision": 0.989405,
+    "macro_recall": 0.950505,
+    "binary_attack_f1": 0.99756,
+    "binary_attack_recall": 0.998544,
+    "binary_attack_precision": 0.996577
+  },
+  "test_per_class_report": {
+    "BENIGN": {
+      "precision": 0.9997039272616137,
+      "recall": 0.9993030760124492,
+      "f1-score": 0.9995034614466459,
+      "support": 314238.0
+    },
+    "Bot": {
+      "precision": 0.9271255060728745,
+      "recall": 0.7842465753424658,
+      "f1-score": 0.849721706864564,
+      "support": 292.0
+    },
+    "BruteForce": {
+      "precision": 1.0,
+      "recall": 0.9970866715222141,
+      "f1-score": 0.9985412107950401,
+      "support": 1373.0
+    },
+    "DDoS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 19202.0
+    },
+    "DoS": {
+      "precision": 0.9979042121899264,
+      "recall": 0.9994150436996766,
+      "f1-score": 0.9986590565259249,
+      "support": 29062.0
+    },
+    "Heartbleed": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "Infiltration": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "PortScan": {
+      "precision": 0.989374863547049,
+      "recall": 0.9993384298735666,
+      "f1-score": 0.9943316876942768,
+      "support": 13604.0
+    },
+    "WebAttack": {
+      "precision": 0.9905362776025236,
+      "recall": 0.9751552795031055,
+      "f1-score": 0.9827856025039123,
+      "support": 322.0
+    },
+    "accuracy": 0.999151016003745,
+    "macro avg": {
+      "precision": 0.9894049762971096,
+      "recall": 0.9505050084392752,
+      "f1-score": 0.9680479571910282,
+      "support": 378099.0
+    },
+    "weighted avg": {
+      "precision": 0.9991462127177113,
+      "recall": 0.999151016003745,
+      "f1-score": 0.9991428269513997,
+      "support": 378099.0
+    }
+  }
+}
