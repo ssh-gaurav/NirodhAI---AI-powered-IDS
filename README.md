@@ -1,4 +1,4 @@
-# Nirodh — Network Intrusion Detection (CIC-IDS2017)
+# HarpyAI — Network Intrusion Detection (CIC-IDS2017)
 
 End-to-end data cleaning, exploratory data analysis, and machine learning pipeline for multi-class network intrusion detection on the **CIC-IDS2017** dataset.
 
