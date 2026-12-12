@@ -1,0 +1,323 @@
+{
+  "evaluation_split": "validation (378,098 rows; X_test not touched)",
+  "hyperparameters": {
+    "n_estimators": 300,
+    "max_depth": 8,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "tree_method": "hist",
+    "early_stopping_rounds": 20,
+    "random_state": 42
+  },
+  "variants": [
+    {
+      "variant": "1_baseline_all_69",
+      "num_features": 69,
+      "train_seconds": 508.64,
+      "best_iteration": 145,
+      "accuracy": 0.999204,
+      "macro_f1": 0.958799,
+      "weighted_f1": 0.999192,
+      "binary_fpr": 0.000624,
+      "binary_fnr": 0.001456,
+      "bot_total_val": 292,
+      "bot_correct": 221,
+      "bot_misclassified_as_benign": 71,
+      "bot_as_benign_pct": 24.32,
+      "bot_recall": 0.756849,
+      "latency": {
+        "mean_ms": 15.852,
+        "median_ms": 15.906,
+        "p95_ms": 16.926
+      },
+      "per_class": {
+        "BENIGN": {
+          "precision": 0.9997,
+          "recall": 0.9994,
+          "f1": 0.9995,
+          "support": 314237
+        },
+        "Bot": {
+          "precision": 0.9526,
+          "recall": 0.7568,
+          "f1": 0.8435,
+          "support": 292
+        },
+        "BruteForce": {
+          "precision": 0.9993,
+          "recall": 0.9993,
+          "f1": 0.9993,
+          "support": 1372
+        },
+        "DDoS": {
+          "precision": 0.9999,
+          "recall": 0.9999,
+          "f1": 0.9999,
+          "support": 19202
+        },
+        "DoS": {
+          "precision": 0.9982,
+          "recall": 0.9996,
+          "f1": 0.9989,
+          "support": 29062
+        },
+        "Heartbleed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8,
+          "support": 6
+        },
+        "PortScan": {
+          "precision": 0.9897,
+          "recall": 0.999,
+          "f1": 0.9943,
+          "support": 13604
+        },
+        "WebAttack": {
+          "precision": 1.0,
+          "recall": 0.9875,
+          "f1": 0.9937,
+          "support": 321
+        }
+      }
+    },
+    {
+      "variant": "2_no_dest_port",
+      "num_features": 68,
+      "train_seconds": 367.34,
+      "best_iteration": 166,
+      "accuracy": 0.999011,
+      "macro_f1": 0.95516,
+      "weighted_f1": 0.999,
+      "binary_fpr": 0.000786,
+      "binary_fnr": 0.001769,
+      "bot_total_val": 292,
+      "bot_correct": 219,
+      "bot_misclassified_as_benign": 73,
+      "bot_as_benign_pct": 25.0,
+      "bot_recall": 0.75,
+      "latency": {
+        "mean_ms": 17.044,
+        "median_ms": 16.67,
+        "p95_ms": 19.198
+      },
+      "per_class": {
+        "BENIGN": {
+          "precision": 0.9996,
+          "recall": 0.9992,
+          "f1": 0.9994,
+          "support": 314237
+        },
+        "Bot": {
+          "precision": 0.9012,
+          "recall": 0.75,
+          "f1": 0.8187,
+          "support": 292
+        },
+        "BruteForce": {
+          "precision": 0.9985,
+          "recall": 0.9956,
+          "f1": 0.9971,
+          "support": 1372
+        },
+        "DDoS": {
+          "precision": 0.9998,
+          "recall": 0.9999,
+          "f1": 0.9999,
+          "support": 19202
+        },
+        "DoS": {
+          "precision": 0.997,
+          "recall": 0.9991,
+          "f1": 0.998,
+          "support": 29062
+        },
+        "Heartbleed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8,
+          "support": 6
+        },
+        "PortScan": {
+          "precision": 0.9896,
+          "recall": 0.999,
+          "f1": 0.9943,
+          "support": 13604
+        },
+        "WebAttack": {
+          "precision": 0.9968,
+          "recall": 0.9813,
+          "f1": 0.989,
+          "support": 321
+        }
+      }
+    },
+    {
+      "variant": "3_no_init_win",
+      "num_features": 67,
+      "train_seconds": 706.47,
+      "best_iteration": 159,
+      "accuracy": 0.998614,
+      "macro_f1": 0.931016,
+      "weighted_f1": 0.99854,
+      "binary_fpr": 0.000668,
+      "binary_fnr": 0.004682,
+      "bot_total_val": 292,
+      "bot_correct": 134,
+      "bot_misclassified_as_benign": 158,
+      "bot_as_benign_pct": 54.11,
+      "bot_recall": 0.458904,
+      "latency": {
+        "mean_ms": 16.156,
+        "median_ms": 15.893,
+        "p95_ms": 17.904
+      },
+      "per_class": {
+        "BENIGN": {
+          "precision": 0.999,
+          "recall": 0.9993,
+          "f1": 0.9992,
+          "support": 314237
+        },
+        "Bot": {
+          "precision": 0.9116,
+          "recall": 0.4589,
+          "f1": 0.6105,
+          "support": 292
+        },
+        "BruteForce": {
+          "precision": 0.9905,
+          "recall": 0.9913,
+          "f1": 0.9909,
+          "support": 1372
+        },
+        "DDoS": {
+          "precision": 0.9999,
+          "recall": 0.9999,
+          "f1": 0.9999,
+          "support": 19202
+        },
+        "DoS": {
+          "precision": 0.9982,
+          "recall": 0.9959,
+          "f1": 0.9971,
+          "support": 29062
+        },
+        "Heartbleed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8,
+          "support": 6
+        },
+        "PortScan": {
+          "precision": 0.9894,
+          "recall": 0.999,
+          "f1": 0.9942,
+          "support": 13604
+        },
+        "WebAttack": {
+          "precision": 0.9968,
+          "recall": 0.9782,
+          "f1": 0.9874,
+          "support": 321
+        }
+      }
+    },
+    {
+      "variant": "4_no_all_5_suspect",
+      "num_features": 64,
+      "train_seconds": 733.11,
+      "best_iteration": 173,
+      "accuracy": 0.997982,
+      "macro_f1": 0.922471,
+      "weighted_f1": 0.997893,
+      "binary_fpr": 0.000853,
+      "binary_fnr": 0.007516,
+      "bot_total_val": 292,
+      "bot_correct": 124,
+      "bot_misclassified_as_benign": 168,
+      "bot_as_benign_pct": 57.53,
+      "bot_recall": 0.424658,
+      "latency": {
+        "mean_ms": 7.769,
+        "median_ms": 6.022,
+        "p95_ms": 12.557
+      },
+      "per_class": {
+        "BENIGN": {
+          "precision": 0.9985,
+          "recall": 0.9991,
+          "f1": 0.9988,
+          "support": 314237
+        },
+        "Bot": {
+          "precision": 0.9051,
+          "recall": 0.4247,
+          "f1": 0.5781,
+          "support": 292
+        },
+        "BruteForce": {
+          "precision": 1.0,
+          "recall": 0.9672,
+          "f1": 0.9833,
+          "support": 1372
+        },
+        "DDoS": {
+          "precision": 0.9988,
+          "recall": 0.9992,
+          "f1": 0.999,
+          "support": 19202
+        },
+        "DoS": {
+          "precision": 0.9966,
+          "recall": 0.9925,
+          "f1": 0.9945,
+          "support": 29062
+        },
+        "Heartbleed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8,
+          "support": 6
+        },
+        "PortScan": {
+          "precision": 0.9893,
+          "recall": 0.9987,
+          "f1": 0.994,
+          "support": 13604
+        },
+        "WebAttack": {
+          "precision": 0.9966,
+          "recall": 0.9159,
+          "f1": 0.9545,
+          "support": 321
+        }
+      }
+    }
+  ]
+}
