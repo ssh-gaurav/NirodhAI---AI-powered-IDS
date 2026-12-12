@@ -1,0 +1,125 @@
+{
+  "best_improved_variant": "A_port_agnostic_behavioral_5xBot",
+  "calibrated_bot_threshold": 0.5,
+  "validation_summary": [
+    {
+      "variant": "A_port_agnostic_behavioral_5xBot",
+      "num_features": 76,
+      "macro_f1": 0.956,
+      "binary_fpr": 0.00101,
+      "bot_recall": 0.9349,
+      "bot_misclassified_as_benign": 19,
+      "bot_total": 292
+    },
+    {
+      "variant": "B_port_and_win_agnostic_behavioral_5xBot",
+      "num_features": 74,
+      "macro_f1": 0.9293,
+      "binary_fpr": 0.00105,
+      "bot_recall": 0.6267,
+      "bot_misclassified_as_benign": 109,
+      "bot_total": 292
+    }
+  ],
+  "test_metrics_improved_xgb": {
+    "accuracy": 0.998823,
+    "macro_f1": 0.961529,
+    "weighted_f1": 0.998846,
+    "binary_attack_f1": 0.996571,
+    "binary_fpr": 0.001174,
+    "binary_fnr": 0.001096,
+    "bot_precision": 0.7135,
+    "bot_recall": 0.9212,
+    "bot_f1": 0.8042,
+    "bot_misclassified_as_benign": 23,
+    "bot_total": 292
+  },
+  "test_per_class_report": {
+    "BENIGN": {
+      "precision": 0.9997770267472343,
+      "recall": 0.9988257308154965,
+      "f1-score": 0.9993011523822107,
+      "support": 314238.0
+    },
+    "Bot": {
+      "precision": 0.713527851458886,
+      "recall": 0.9212328767123288,
+      "f1-score": 0.804185351270553,
+      "support": 292.0
+    },
+    "BruteForce": {
+      "precision": 0.9963530269876003,
+      "recall": 0.9949016751638747,
+      "f1-score": 0.9956268221574344,
+      "support": 1373.0
+    },
+    "DDoS": {
+      "precision": 1.0,
+      "recall": 0.9998958441828976,
+      "f1-score": 0.999947919379199,
+      "support": 19202.0
+    },
+    "DoS": {
+      "precision": 0.9963281973851275,
+      "recall": 0.9990365425641732,
+      "f1-score": 0.9976805319313438,
+      "support": 29062.0
+    },
+    "Heartbleed": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "Infiltration": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "PortScan": {
+      "precision": 0.989447638454261,
+      "recall": 0.9994119376653925,
+      "f1-score": 0.994404827207899,
+      "support": 13604.0
+    },
+    "WebAttack": {
+      "precision": 0.9692307692307692,
+      "recall": 0.9782608695652174,
+      "f1-score": 0.973724884080371,
+      "support": 322.0
+    },
+    "accuracy": 0.9988230595690547,
+    "macro avg": {
+      "precision": 0.9627405011404309,
+      "recall": 0.9657294974077089,
+      "f1-score": 0.9615289308108778,
+      "support": 378099.0
+    },
+    "weighted avg": {
+      "precision": 0.9988921002787843,
+      "recall": 0.9988230595690547,
+      "f1-score": 0.9988459952685326,
+      "support": 378099.0
+    }
+  },
+  "isolation_forest_fallback_on_test": {
+    "total_attacks_missed_as_benign": 70,
+    "caught_by_isolation_forest": 0,
+    "benign_false_flags_by_isolation_forest": 3355,
+    "rare_class_fallback": {
+      "Bot": {
+        "missed_by_xgb": 23,
+        "flagged_by_isolation_forest": 0
+      },
+      "Infiltration": {
+        "missed_by_xgb": 1,
+        "flagged_by_isolation_forest": 0
+      },
+      "Heartbleed": {
+        "missed_by_xgb": 0,
+        "flagged_by_isolation_forest": 0
+      }
+    }
+  }
+}
