@@ -18,8 +18,11 @@ data/processed/*.pkl
 data/processed/splits/
 
 # Model binaries & preprocessing artifacts
-model/*.joblib
-model/*.pkl
+model/**/*.joblib
+model/**/*.pkl
+
+# Accidental duplicate copies
+* - Copy.png
 
 # OS & IDE
 .DS_Store

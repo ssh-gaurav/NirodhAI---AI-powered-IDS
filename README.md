@@ -87,7 +87,7 @@ All 5 techniques were trained on the 9-class `Attack_Category` target (`BENIGN`,
 ## 4. Project Structure & Usage
 
 ```text
-Nirodh/
+HarpyAI/
 ├── data/
 │   ├── raw/                        # Raw CIC-IDS2017 CSVs (gitignored)
 │   └── processed/

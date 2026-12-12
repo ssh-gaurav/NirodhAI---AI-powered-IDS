@@ -1,5 +1,5 @@
 """
-Model Training & Technique Comparison Pipeline for CIC-IDS2017 (Nirodh).
+Model Training & Technique Comparison Pipeline for CIC-IDS2017 (HarpyAI).
 
 Trains and compares multiple top tabular ML techniques on the 9-class
 Attack_Category target using the pre-built stratified splits (zero leakage):
