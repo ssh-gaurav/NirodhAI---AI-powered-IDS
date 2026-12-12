@@ -1,0 +1,109 @@
+{
+  "sample_size": 1798,
+  "class_names": [
+    "BENIGN",
+    "Bot",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "WebAttack"
+  ],
+  "top_15_global_features": [
+    {
+      "feature": "Destination Port",
+      "mean_abs_shap": 1.034574270248413
+    },
+    {
+      "feature": "Init_Win_bytes_backward",
+      "mean_abs_shap": 0.47422510385513306
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "mean_abs_shap": 0.3904334306716919
+    },
+    {
+      "feature": "Init_Win_bytes_forward",
+      "mean_abs_shap": 0.36330509185791016
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "mean_abs_shap": 0.30332833528518677
+    },
+    {
+      "feature": "Fwd Packet Length Max",
+      "mean_abs_shap": 0.2807122766971588
+    },
+    {
+      "feature": "Fwd IAT Min",
+      "mean_abs_shap": 0.2523038387298584
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "mean_abs_shap": 0.2519747316837311
+    },
+    {
+      "feature": "Fwd Header Length",
+      "mean_abs_shap": 0.25180843472480774
+    },
+    {
+      "feature": "Flow Duration",
+      "mean_abs_shap": 0.23948758840560913
+    },
+    {
+      "feature": "Packet Length Mean",
+      "mean_abs_shap": 0.23215705156326294
+    },
+    {
+      "feature": "Bwd Packet Length Std",
+      "mean_abs_shap": 0.230386883020401
+    },
+    {
+      "feature": "Bwd Packets/s",
+      "mean_abs_shap": 0.20756660401821136
+    },
+    {
+      "feature": "Average Packet Size",
+      "mean_abs_shap": 0.18437349796295166
+    },
+    {
+      "feature": "Flow IAT Min",
+      "mean_abs_shap": 0.18126747012138367
+    }
+  ],
+  "suspect_feature_share_pct": 34.05,
+  "suspect_features": [
+    {
+      "feature": "Destination Port",
+      "mean_abs_shap": 1.034574270248413,
+      "pct_of_total_shap": 14.010000228881836
+    },
+    {
+      "feature": "Init_Win_bytes_backward",
+      "mean_abs_shap": 0.47422510385513306,
+      "pct_of_total_shap": 6.420000076293945
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "mean_abs_shap": 0.3904334306716919,
+      "pct_of_total_shap": 5.289999961853027
+    },
+    {
+      "feature": "Init_Win_bytes_forward",
+      "mean_abs_shap": 0.36330509185791016,
+      "pct_of_total_shap": 4.920000076293945
+    },
+    {
+      "feature": "Fwd Header Length",
+      "mean_abs_shap": 0.25180843472480774,
+      "pct_of_total_shap": 3.4100000858306885
+    }
+  ],
+  "limitations": [
+    "SHAP computed on a reproducible subset (up to 250/class + all Bot/Infiltration/Heartbleed) rather than all 378,099 test rows.",
+    "Infiltration (n=5) and Heartbleed (n=1) have extremely small test support; their SHAP values are descriptive only.",
+    "CIC-IDS2017 was collected in a controlled lab testbed; high reliance on Destination Port or Init_Win_bytes_* may not generalize identically to other networks."
+  ]
+}
